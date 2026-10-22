@@ -26,7 +26,7 @@ This is the official GitHub organization for Ingenic. It serves as the central h
 | MCU | | [MCU-series](https://github.com/ingenic-official/MCU-series) |
 | C 系列 | | [c-series](https://github.com/ingenic-official/c-series) |
 | 算法 | | [algo](https://github.com/ingenic-official/algo) |
-
+| 平台部 | | [platform-team](https://github.com/ingenic-official/Platform-Team) |
 ## 主要项目 / Featured Projects
 
 - *(Pin 几个核心仓库后会显示在这里)*
