@@ -15,8 +15,7 @@ This is the official GitHub organization for Ingenic. It serves as the central h
 
 ## 联系我们 / Contact Us
 
-- **联系邮箱**: github_official@ingenic.com
-- **支持邮箱**: support_hf@ingenic.com
+- **联系邮箱**: support_hf@ingenic.com
 
 ## 业务线 / Business Lines
 
